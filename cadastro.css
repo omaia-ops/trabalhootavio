@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+    color: rgb(0, 0, 0);
+}
+div{
+    margin-right: 200px;
+      margin-top: 170px;
+}
+form:hover{
+    transform: scale(1.1);
+}
+body{
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    background-image: url(imagem.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+label{
+    color: white;
+}
+form{
+    width: 500px;
+    height: 400px;
+    background-color: rgb(2, 0, 131);
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: -8px 10px 5px 0px rgba(237,231,231,0.75);
+-webkit-box-shadow: -8px 10px 5px 0px rgba(237,231,231,0.75);
+-moz-box-shadow: -8px 10px 5px 0px rgba(237,231,231,0.75);
+    margin-top: 150px;
+    margin-left: 510px;
+    transition: background-color 0.3s ease, transform 0.3s ease
+}
+select, input[type="text"],input[type="email"],input[type="number"]{
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+input[type="submit"]:hover{
+    transform: scale(1.1);
+}
+input[type="submit"]{
+    margin-right: 50px;
+}
+input[type="passworld"]{
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+select{
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}

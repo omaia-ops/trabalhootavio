@@ -1,0 +1,15 @@
+input[type="submit"]{
+    background-color: rgb(2, 214, 13);
+}
+
+.container{
+    border-radius: 3px;
+}
+
+.container{
+    margin-top: 100px;
+}
+
+body{
+    background-image: url(imagem2.jpg);
+}
